@@ -1,12 +1,14 @@
 # project-journey
 
+![project-journey: eight 3D objects on one blue road, one for each skill in order: a folder for project-docs, a process board for workflow-project, a tablet for frameflow, building blocks with a magnifier for the build and its two handoffs, a shield for break-it, books for introflow, a clipboard for checkflow and a desk calendar for weekflow](media/project-journey-hero.png)
+
 **Which skill do I use first, and which one comes next?**
 
 A guide to the WorkSpace Labs agent skills for a client software project, from the first meeting to the
 maintenance visits after handover. Each step names what the human says, the skill the agent uses, and what
 comes out.
 
-**Version 0.1.0**
+**Version 0.1.1**
 
 ---
 
@@ -15,23 +17,6 @@ comes out.
 **A new project starts with [project-docs](https://github.com/workspace-labs/project-docs).**
 Say *"I have a new project"*. The agent prepares the meeting form for the client meetings, and every
 other skill follows from there.
-
-## The map
-
-```mermaid
-flowchart TD
-  A["1 · project-docs<br/>meeting form, client meetings"] --> B["2 · workflow-project<br/>how the project works"]
-  B --> C["3 · project-docs<br/>requirements approved: PRD, TRD"]
-  C --> D["4 · frameflow<br/>the storyboard in the client's colours<br/>client approves"]
-  D --> E["5 · project-docs<br/>finish the plan"]
-  E --> F["6 · software-engineering-build-standard<br/>build in rounds, with the two handoffs"]
-  F --> G["7 · break-it<br/>attack a throwaway copy"]
-  G --> H["8 · frameflow<br/>same storyboard, real screenshots"]
-  H --> I["9 · introflow<br/>the book: every window, every feature"]
-  I --> J["10 · checkflow<br/>check, then the owner hands over"]
-  J --> K["11 · project-docs<br/>maintenance record"]
-  W(["weekflow<br/>alongside, for every client meeting"]) -.-> F
-```
 
 ## Step by step
 
