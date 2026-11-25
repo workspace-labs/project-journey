@@ -8,7 +8,7 @@ A guide to the WorkSpace Labs agent skills for a client software project, from t
 maintenance visits after handover. Each step names what the human says, the skill the agent uses, and what
 comes out.
 
-**Version 0.2.0**
+**Version 0.2.1**
 
 ---
 
@@ -54,6 +54,8 @@ project's real work.
 **A personal project?** Skip the client meetings and usually weekflow; you are the one who approves.
 
 ## A project that is already built
+
+![Build, or develop? A new project comes in by the idea, the client meetings and the workflow of how it will work. A project that is already built comes in by a blue way: today's workflow with its gaps, a health check of the code, and the owner sorting every finding. Both then follow the same road: the documents, the plan, build, check, hand over.](media/build-or-develop.png)
 
 **To add a feature to a built project, or change how it works, it also starts with
 [project-docs](https://github.com/workspace-labs/project-docs).** Say *"I want to develop this project"*.

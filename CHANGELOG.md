@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-11-25
+
+- Add the picture "Build, or develop?": one road to the handover, and the blue way in that only a built project takes.
+
 ## 0.2.0 — 2026-11-25
 
 - Add the road for a project that is already built: today's workflow with its gaps, a read-only health check, the owner sorts every item, then the plan and the build (workflow-project 0.5.0, project-docs 0.17.0).
