@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 — 2026-11-25
+
+- "Build, or develop?" is now the picture at the top of the page; the journey picture moves to the step-by-step section.
+
 ## 0.2.1 — 2026-11-25
 
 - Add the picture "Build, or develop?": one road to the handover, and the blue way in that only a built project takes.
