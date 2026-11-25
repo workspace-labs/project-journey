@@ -8,7 +8,7 @@ A guide to the WorkSpace Labs agent skills for a client software project, from t
 maintenance visits after handover. Each step names what the human says, the skill the agent uses, and what
 comes out.
 
-**Version 0.1.1**
+**Version 0.2.0**
 
 ---
 
@@ -52,6 +52,26 @@ project's real work.
   build it.
 
 **A personal project?** Skip the client meetings and usually weekflow; you are the one who approves.
+
+## A project that is already built
+
+**To add a feature to a built project, or change how it works, it also starts with
+[project-docs](https://github.com/workspace-labs/project-docs).** Say *"I want to develop this project"*.
+Today comes first, the change second.
+
+| # | The human says | The agent uses | What comes out |
+|---|---|---|---|
+| 1 | "I want to develop this project" | **[project-docs](https://github.com/workspace-labs/project-docs)** with **[workflow-project](https://github.com/workspace-labs/workflow-project)** | The agent reads the project. The workflow PDF shows how it works **today**, with the gaps found. The owner confirms it. |
+| 2 | "Yes, that is how it works" | **[project-docs](https://github.com/workspace-labs/project-docs)** | A health check of the code, read-only: each finding with its file and line. Nothing is fixed. |
+| 3 | "Fix this now, that later" | **[project-docs](https://github.com/workspace-labs/project-docs)** | The owner sorts every gap and every finding: fix now, later, or leave. The PRD marks every line: works today, changes, or new. Dates and budget are agreed after this. |
+| 4 | "Finish the plan" | **[project-docs](https://github.com/workspace-labs/project-docs)** | The plan. Its first step changes nothing: a safe copy, and the checks of what works today. The same checks run again at the end. |
+| 5 | "Start building" | steps 6 to 11 above | The build, the reviews, the checks and the handover, as for a new project. **workflow-project** draws the workflow after the change and keeps the one of today. |
+
+- **Look inside before you promise.** The time and the price are agreed after the gaps and the health
+  check, not before.
+- **The agent shows; the owner decides.** A gap or a finding is never tidied away and never fixed
+  without being asked.
+- **The health check does not find everything.** break-it and the reviews still do their own work.
 
 ## Install the skills
 

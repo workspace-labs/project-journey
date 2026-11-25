@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 — 2026-11-25
+
+- Add the road for a project that is already built: today's workflow with its gaps, a read-only health check, the owner sorts every item, then the plan and the build (workflow-project 0.5.0, project-docs 0.17.0).
+
 ## 0.1.1 — 2026-11-24
 
 - Add the hero picture: the journey as eight 3D objects on one road, one for each skill.
