@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 — 2026-11-26
+
+- Name Project Checker in the built-project road and add both checkers to the install guide so readers know how to check their code and skills.
+
 ## 0.2.2 — 2026-11-25
 
 - "Build, or develop?" is now the picture at the top of the page; the journey picture moves to the step-by-step section.

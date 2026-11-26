@@ -8,7 +8,7 @@ A guide to the WorkSpace Labs agent skills for a client software project, from t
 maintenance visits after handover. Each step names what the human says, the skill the agent uses, and what
 comes out.
 
-**Version 0.2.2**
+**Version 0.3.0**
 
 ---
 
@@ -64,16 +64,18 @@ Today comes first, the change second.
 | # | The human says | The agent uses | What comes out |
 |---|---|---|---|
 | 1 | "I want to develop this project" | **[project-docs](https://github.com/workspace-labs/project-docs)** with **[workflow-project](https://github.com/workspace-labs/workflow-project)** | The agent reads the project. The workflow PDF shows how it works **today**, with the gaps found. The owner confirms it. |
-| 2 | "Yes, that is how it works" | **[project-docs](https://github.com/workspace-labs/project-docs)** | A health check of the code, read-only: each finding with its file and line. Nothing is fixed. |
+| 2 | "Yes, that is how it works" | **[project-docs](https://github.com/workspace-labs/project-docs)** with **[Project Checker](https://github.com/workspace-labs/agent-health-checks)** | A health check of the code, read-only: each finding with its file and line. Nothing is fixed. |
 | 3 | "Fix this now, that later" | **[project-docs](https://github.com/workspace-labs/project-docs)** | The owner sorts every gap and every finding: fix now, later, or leave. The PRD marks every line: works today, changes, or new. Dates and budget are agreed after this. |
 | 4 | "Finish the plan" | **[project-docs](https://github.com/workspace-labs/project-docs)** | The plan. Its first step changes nothing: a safe copy, and the checks of what works today. The same checks run again at the end. |
 | 5 | "Start building" | steps 6 to 11 above | The build, the reviews, the checks and the handover, as for a new project. **workflow-project** draws the workflow after the change and keeps the one of today. |
+
+Project Checker reads JavaScript and TypeScript projects. For other languages, the agent reads the code itself.
 
 - **Look inside before you promise.** The time and the price are agreed after the gaps and the health
   check, not before.
 - **The agent shows; the owner decides.** A gap or a finding is never tidied away and never fixed
   without being asked.
-- **The health check does not find everything.** break-it and the reviews still do their own work.
+- **The health check does not find everything.** After Project Checker, break-it and the reviews still do their own work.
 
 ## Install the skills
 
@@ -90,7 +92,10 @@ npx skills add workspace-labs/break-it -g
 npx skills add workspace-labs/introflow -g
 npx skills add workspace-labs/checkflow -g
 npx skills add workspace-labs/weekflow -g
+npx skills add workspace-labs/agent-health-checks -g --skill audit-agent-skills audit-project-health
 ```
+
+Skills Checker checks every skill you install, read-only; run it after adding new skills.
 
 Each skill's own page says what it needs and how to install it by hand.
 
