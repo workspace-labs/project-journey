@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 — 2026-12-12
+
+- A new picture at the top of the page: the road as seven signposts in order, in the same look as the other skills. It replaces the earlier road picture in the step-by-step section.
+- "Build, or develop?" moves to the section it explains, "A project that is already built". Its corner now carries the name alone.
+
 ## 0.3.0 — 2026-11-26
 
 - Name Project Checker in the built-project road and add both checkers to the install guide so readers know how to check their code and skills.

@@ -1,6 +1,6 @@
 # project-journey
 
-![Build, or develop? A new project comes in by the idea, the client meetings and the workflow of how it will work. A project that is already built comes in by a blue way: today's workflow with its gaps, a health check of the code, and the owner sorting every finding. Both then follow the same road: the documents, the plan, build, check, hand over.](media/build-or-develop.png)
+![project-journey: which skill first, and which comes next. A blue road across a desk with seven signposts in order: project-docs, workflow-project, frameflow, build, break-it, introflow, checkflow. A flag stands on the first.](media/project-journey-hero-v2.jpg)
 
 **Which skill do I use first, and which one comes next?**
 
@@ -8,7 +8,7 @@ A guide to the WorkSpace Labs agent skills for a client software project, from t
 maintenance visits after handover. Each step names what the human says, the skill the agent uses, and what
 comes out.
 
-**Version 0.3.0**
+**Version 0.3.1**
 
 ---
 
@@ -19,8 +19,6 @@ Say *"I have a new project"*. The agent prepares the meeting form for the client
 other skill follows from there.
 
 ## Step by step
-
-![project-journey: eight 3D objects on one blue road, one for each skill in order: a folder for project-docs, a process board for workflow-project, a tablet for frameflow, building blocks with a magnifier for the build and its two handoffs, a shield for break-it, books for introflow, a clipboard for checkflow and a desk calendar for weekflow](media/project-journey-hero.png)
 
 | # | The human says | The agent uses | What comes out |
 |---|---|---|---|
@@ -60,6 +58,8 @@ project's real work.
 **To add a feature to a built project, or change how it works, it also starts with
 [project-docs](https://github.com/workspace-labs/project-docs).** Say *"I want to develop this project"*.
 Today comes first, the change second.
+
+![Build, or develop? A new project comes in by the idea, the client meetings and the workflow of how it will work. A project that is already built comes in by a blue way: today's workflow with its gaps, a health check of the code, and the owner sorting every finding. Both then follow the same road: the documents, the plan, build, check, hand over.](media/build-or-develop-v2.png)
 
 | # | The human says | The agent uses | What comes out |
 |---|---|---|---|
