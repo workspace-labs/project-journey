@@ -8,7 +8,7 @@ A guide to the WorkSpace Labs agent skills for a client software project, from t
 maintenance visits after handover. Each step names what the human says, the skill the agent uses, and what
 comes out.
 
-**Version 0.3.1**
+**Version 0.3.2**
 
 ---
 
@@ -24,7 +24,7 @@ other skill follows from there.
 |---|---|---|---|
 | 1 | "I have a new project" | **[project-docs](https://github.com/workspace-labs/project-docs)** | The client meeting form (PDF or HTML). The human holds as many meetings as needed. |
 | 2 | "Read the meeting forms" | **[workflow-project](https://github.com/workspace-labs/workflow-project)** | The workflow PDF: how the project works from A to Z, drawn from the client's answers. The owner confirms it. |
-| 3 | "Write the requirements" | **[project-docs](https://github.com/workspace-labs/project-docs)** | The PRD (what and why), then the TRD (what it is built with), each approved. |
+| 3 | "Write the requirements" | **[project-docs](https://github.com/workspace-labs/project-docs)** | The PRD (what and why), then for a client the IT document (what the client's IT needs, and the rules the project must follow), then the TRD (what it is built with), each approved. |
 | 4 | "Draw the screens" | **[frameflow](https://github.com/workspace-labs/frameflow)** | The storyboard: every screen, what the user sees and taps, what happens when something goes wrong, and the flow map, in the client's own colours. The client approves it. |
 | 5 | "Finish the plan" | **[project-docs](https://github.com/workspace-labs/project-docs)** | Design, data, security, handover and the build plan, approved. Nothing is built before this. |
 | 6 | "Start building" | **[software-engineering-build-standard](https://github.com/workspace-labs/software-engineering-build-standard)** | The real build, done the right way, in rounds. After each round the builder reports with **[engineering-builder-handoff](https://github.com/workspace-labs/agent-builder-handoff)** and a second agent checks it with **[independent-review-handoff](https://github.com/workspace-labs/agent-review-handoff)**. |
@@ -51,7 +51,7 @@ project's real work.
 - **A meeting that changes the scope goes back to project-docs.** Write the change, get it approved, then
   build it.
 
-**A personal project?** Skip the client meetings and usually weekflow; you are the one who approves.
+**A personal project?** Skip the client meetings, the IT document and usually weekflow; you are the one who approves.
 
 ## A project that is already built
 
@@ -69,7 +69,7 @@ Today comes first, the change second.
 | 4 | "Finish the plan" | **[project-docs](https://github.com/workspace-labs/project-docs)** | The plan. Its first step changes nothing: a safe copy, and the checks of what works today. The same checks run again at the end. |
 | 5 | "Start building" | steps 6 to 11 above | The build, the reviews, the checks and the handover, as for a new project. **workflow-project** draws the workflow after the change and keeps the one of today. |
 
-Project Checker reads JavaScript and TypeScript projects. For other languages, the agent reads the code itself.
+Project Checker is the `audit-project-health` skill. It reads JavaScript and TypeScript projects. For other languages, the agent reads the code itself.
 
 - **Look inside before you promise.** The time and the price are agreed after the gaps and the health
   check, not before.
@@ -95,7 +95,8 @@ npx skills add workspace-labs/weekflow -g
 npx skills add workspace-labs/agent-health-checks -g --skill audit-agent-skills audit-project-health
 ```
 
-Skills Checker checks every skill you install, read-only; run it after adding new skills.
+The last line installs both checkers: Project Checker (`audit-project-health`) and Skills Checker
+(`audit-agent-skills`). Skills Checker checks every skill you install, read-only; run it after adding new skills.
 
 Each skill's own page says what it needs and how to install it by hand.
 

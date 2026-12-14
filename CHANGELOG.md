@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2 — 2026-12-14
+
+- Step 3 adds the IT document between the PRD and the TRD for a client project, as project-docs now writes it; a personal project skips it.
+- Name the skill behind each checker: Project Checker is `audit-project-health`, Skills Checker is `audit-agent-skills`.
+
 ## 0.3.1 — 2026-12-12
 
 - A new picture at the top of the page: the road as seven signposts in order, in the same look as the other skills. It replaces the earlier road picture in the step-by-step section.
