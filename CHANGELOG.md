@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.3 — 2026-12-21
+
+- Clarify when the builder may run a first check, how to report it and who decides if it is enough.
+
 ## 0.3.2 — 2026-12-14
 
 - Step 3 adds the IT document between the PRD and the TRD for a client project, as project-docs now writes it; a personal project skips it.

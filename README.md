@@ -8,7 +8,7 @@ A guide to the WorkSpace Labs agent skills for a client software project, from t
 maintenance visits after handover. Each step names what the human says, the skill the agent uses, and what
 comes out.
 
-**Version 0.3.2**
+**Version 0.3.3**
 
 ---
 
@@ -45,8 +45,10 @@ project's real work.
   the same storyboard gets real screenshots and is approved again.
 - **Finish the plan before building.** The client's approval of the storyboard is not the start signal:
   project-docs step 5 is.
-- **The builder never checks their own work.** The review handoff, break-it and checkflow are run by
-  someone else.
+- **The builder never checks their own work.** Someone else runs the review, break-it and checkflow.
+  Only if nobody else is available may the builder run a review marked **SELF-REVIEW** or run checkflow.
+  The checkflow report must then say "Checked by the same agent that built it." The builder never runs break-it.
+  A self-check is only a first check. It never counts as independent. The owner decides if it is enough for that delivery.
 - **introflow comes after the final fixes**, so it describes the real product, not an early version.
 - **A meeting that changes the scope goes back to project-docs.** Write the change, get it approved, then
   build it.
